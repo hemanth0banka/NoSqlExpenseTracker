@@ -23,7 +23,9 @@ const logs = fs.createWriteStream(path.join(__dirname, 'access.log'), { flags: '
 
 app.use(express.json())
 app.use(express.static(path.join(__dirname, 'public')))
-app.use(cors())
+app.use(cors({
+    origin : '*'
+}))
 app.use(morgan('combined', { stream: logs }))
 app.use(compression())
 console.log('Server is Running...')

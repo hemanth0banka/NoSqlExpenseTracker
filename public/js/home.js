@@ -180,6 +180,9 @@ window.addEventListener('load', async () => {
         }
     }
     catch (e) {
+        if (e.status === 401) {
+            window.location.href = 'http://localhost:1000/'
+        }
         console.log(e)
     }
 })
@@ -276,6 +279,7 @@ document.querySelector('#expenses').addEventListener('click', async (event) => {
     let op1 = document.createElement('option')
     op1.value = 4
     op1.innerHTML = 4
+    op1.selected = true
     let op2 = document.createElement('option')
     op2.value = 10
     op2.innerHTML = 10
