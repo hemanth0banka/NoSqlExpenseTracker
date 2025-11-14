@@ -38,6 +38,7 @@ app.get('/home', (req, res) => {
 app.use('/login', login)
 app.use('/signup', signup)
 app.use('/forgot', forgot)
+
 app.use(tokenValidator)
 app.use('/expenses', expenses)
 app.use('/pro', pro)
