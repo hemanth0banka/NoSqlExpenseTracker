@@ -55,7 +55,7 @@ app.use(errorHandler);
 
 (async () => {
     try {
-        await mongoose.connect('mongodb://localhost:27017/')
+        await mongoose.connect('mongodb://localhost:27017/Expenses')
         console.log('DataBase Connected ...')
         app.listen(port, () => {
             console.log(`Listening at http://localhost:${port}`)

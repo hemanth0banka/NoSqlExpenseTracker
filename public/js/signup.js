@@ -18,6 +18,7 @@ document.querySelector('form').addEventListener('submit',async (event)=>{
     }
     catch(e)
     {
+        if(e.response.status === 400) alert('email already in use')
         console.log(e)
     }
 })
